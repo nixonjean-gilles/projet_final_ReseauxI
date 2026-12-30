@@ -1,4 +1,4 @@
-Évolution des générations de réseaux mobiles (de la 1G à la 6G)
+## Évolution des générations de réseaux mobiles (de la 1G à la 6G)
 Les réseaux mobiles sont des systèmes de communication sans fil qui permettent aux utilisateurs de communiquer et d'accéder à Internet à partir de leurs appareils mobiles. Ils occupent ainsi une place importante dans notre quotidien, car ils facilitent les échanges et permettent de rester connecté presque partout.
 Tout d'abord, nous avons la 1G, qui représente la première génération des réseaux mobiles. Elle permettait principalement de passer des appels vocaux grâce à la transmission analogique.
 Ensuite, la 2G, qui constitue la deuxième génération, a apporté une amélioration importante grâce à la numérisation des communications. Elle a permis d'améliorer la qualité et la sécurité des communications, tout en introduisant la possibilité d'envoyer des SMS et de transmettre des données.
