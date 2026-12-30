@@ -1,5 +1,4 @@
-
-Partie IV : Application de la 5G et la 6G
+## Partie IV : Application de la 5G et la 6G
 
 Les réseaux mobiles ont beaucoup changé au cours des dernières années. Après la 4G, la cinquième génération, appelée 5G, apporte des débits plus élevés, un temps de réponse plus court et la possibilité de connecter un grand nombre d’appareils. Ces améliorations ne servent pas seulement aux téléphones. Elles peuvent aussi être utiles dans les hôpitaux, les moyens de transport, les entreprises, les écoles et les villes.
  La sixième génération, ou 6G, est encore au stade de la recherche et du développement. Elle devrait permettre d’aller plus loin, notamment grâce à des communications plus immersives, à une utilisation plus importante de l’intelligence artificielle et à une meilleure connexion entre le monde physique et le monde numérique. Il faut toutefois faire la différence entre les services déjà possibles avec la 5G et les idées qui sont encore étudiées pour la 6G.
