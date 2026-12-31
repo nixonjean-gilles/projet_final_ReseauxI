@@ -4,4 +4,4 @@ La 5G (5e génération de standards pour la téléphonie mobile) succède à la 
  ## Les trois grands profils de service (normalisés par l'UIT)
 eMBB (Enhanced Mobile Broadband) : Haut débit mobile amélioré offrant des débits descendants très élevés (jusqu'à plusieurs gigabits par seconde) pour le streaming 4K/8K et la réalité virtuelle.
 URLLC (Ultra-Reliable Low-Latency Communications) : Communications ultra-fiables à très faible latence (de l'ordre de 1 ms dans les conditions idéales), indispensables pour les véhicules autonomes ou la télémédecine.
-mMTC (Massive Machine-Type Communications) : Connectivité massive permettant de relier jusqu'à un million d'objets connectés (IoT) par kilomètre carré tout en préservant leur autonomie énergétique.
+mMTC (Massive Machine-Type Communications) : Connectivité massive permettant de relier jusqu'à un million d'objets connectés (IoT) par kilomètre carré tout en préservant leur autonomie énergétique.
