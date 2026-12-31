@@ -18,3 +18,12 @@ L'architecture 5G repose sur une séparation claire entre le réseau d'accès ra
 Bande basse (< 1 GHz, ex. 700 MHz) : Excellente portée et très bonne pénétration à l'intérieur des bâtiments, mais débits plus modestes.
 Bande moyenne (Mid-band, 1 à 6 GHz, ex. 3,5 GHz) : Meilleur compromis entre couverture géographique et débits élevés. C'est la bande principale déployée pour la 5G commerciale.
 Bande haute / Ondes millimétriques (mmWave, > 24 GHz) : Débits extrêmement rapides et capacité gigantesque, mais portée très courte et forte sensibilité aux obstacles (murs, pluie, feuillage).
+ ## Exemples concrets de cas d'usage
+Santé et télémédecine : Téléconsultation haute définition, suivi médical à distance et assistance à la chirurgie connectée.
+Transports et villes intelligentes : Gestion dynamique du trafic, véhicules autonomes/connectés (V2X) et éclairage public intelligent.
+Industrie 4.0 : Automatisation des usines, pilotage de robots en temps réel et maintenance prédictive via capteurs IoT.
+Grand public et divertissement : Cloud gaming sans latence perceptible, streaming vidéo 4K/8K et réalité augmentée/virtuelle.
+
+ ## 5. Shéma d’architecture et trajet général des communications
+ ## Architecture général des communications
+De l’équipement utilisateur (UE) jusqu’aux réseau de données externes (Internet/Services)
