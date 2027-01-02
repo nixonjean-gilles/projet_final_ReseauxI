@@ -30,3 +30,22 @@ Un nombre beaucoup plus élevé d’appareils pourra être connecté simultaném
 5-Développement des communications holographiques
  La communication holographique représente l’un des cas d’usage les plus exigeants de la 6G. L’idée est de remplacer la visioconférence 2D par une télépresence en temps réel. Cela vise à intégrer l’image 3D directement dans notre environnement réel, la projection sera si fidèle que l’on pourra tourner autour et observer les changements de perspective. Concrètement cela permettra d’organiser des réunions virtuelles en 3D, d’améliorer les formations à distance et bien plus encore. 
 
+#### Différence entre la 5G et la 6G 
+Par rapport à la 5G, la 6G change sur quatre points : l’optimisation énergétique, l’intelligence artificielle intégrée au réseau, l’usage des fréquences térahertz et la détection de l’environnement par les antennes.
+
+
+
+1. L’optimisation énergétique
+Avec la 5G, les antennes peuvent déjà se mettre en veille, mais elles continuent souvent à consommer beaucoup d’électricité quand peu de personnes les utilisent. La 6G veut faire mieux : quand la demande est faible, par exemple la nuit, une partie de l’antenne s’éteint, puis se rallume quand il le faut. C’est comme une lumière qui s’allume seulement quand quelqu’un est présent. On économise ainsi de l’énergie.
+
+2. L’intelligence artificielle intégrée au réseau
+La 5G transporte surtout les données sans chercher à comprendre leur sens. Avec l’IA, la 6G pourrait reconnaître ce qui est important et envoyer seulement l’essentiel. L’IA aidera aussi le réseau à prévoir les moments de forte utilisation et à repérer les pannes.
+
+3. L’usage des fréquences térahertz
+La 5G utilise surtout des fréquences en dessous de 7 GHz. Dans certains endroits, elle monte plus haut, entre environ 24 et 71 GHz, mais elle n’utilise pas les térahertz.La 6G pourrait aller beaucoup plus haut, à partir d’environ 100 GHz. Elle aurait alors plus de place pour faire passer les données. Prenons l’exemple d’une route. Avec la 5G, la route a déjà plusieurs voies. Avec les térahertz de la 6G, elle devient une route géante avec encore plus de voies : plus de voitures, c’est-à-dire plus de données, peuvent passer en même temps. Mais il y a une limite : plus la fréquence est élevée, moins le signal va loin, et les murs le bloquent facilement. La 6G n’utilisera donc pas les térahertz partout. Ils serviront surtout dans des lieux précis, comme les stades, les usines ou les salles très fréquentées.
+
+4. La détection de l’environnement par les antennes
+Avec la 5G, les antennes servent surtout à communiquer. Avec la 6G, elles pourront aussi « sentir » ce qui les entoure, un peu comme un radar. Elles envoient des ondes et analysent celles qui reviennent. Elles pourront ainsi repérer un drone, une voiture ou un obstacle.
+
+En résumé, la 6G ne sera pas seulement une 5G plus rapide. Elle devrait consommer l’énergie plus intelligemment, utiliser davantage l’IA, exploiter de nouvelles fréquences et détecter son environnement. La 6G est encore en préparation, et elle est attendue vers 2030. Il faudra aussi veiller au coût de son installation et à la protection de la vie privée.
+
